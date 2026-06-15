@@ -1,0 +1,13 @@
+# Capture artifacts (root-owned khi chạy sudo)
+captures/*
+!captures/.gitkeep
+
+# Wordlist tạm khi crack
+wordlists/.combined-*
+
+# Rockyou tải tay (lớn)
+wordlists/rockyou.txt
+
+# Log runtime
+*.log
+connect-*.out
